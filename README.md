@@ -62,7 +62,7 @@ Máx 2 personas
 
 
 ## Penalizaciones
-Código no corre
-Funcionalidades incompletas
-Código copiado sin adaptación
-Código no ordenado
+1. Código no corre
+2. Funcionalidades incompletas
+3. Código copiado sin adaptación
+4. Código no ordenado
