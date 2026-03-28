@@ -9,7 +9,7 @@ Libre
 ## Trabajo en equipo:
 Máx 2 personas
 
-## Rúbcrica:
+## Rúbrica:
 
 ### Funcionalidad
 
@@ -28,7 +28,7 @@ Máx 2 personas
 | Básico       | Navegación limitada o confusa                    | 5      |
 | Insuficiente | No hay navegación funcional                      | 0      |
 
-## Manejo de Estado
+### Manejo de Estado
 | Nivel        | Descripción                                                       | Puntos |
 | ------------ | ----------------------------------------------------------------- | ------ |
 | Excelente    | Uso correcto de useState, inmutabilidad y flujo entre componentes | 15     |
