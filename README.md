@@ -16,33 +16,33 @@ Máx 2 personas
 | Nivel        | Descripción                                                           | Puntos |
 | ------------ | --------------------------------------------------------------------- | ------ |
 | Excelente    | Lista, agregar, eliminar y filtro funcionan correctamente sin errores | 40     |
-| Bueno        | La mayoría de funcionalidades funcionan, con pequeños errores         | 30     |
-| Básico       | Algunas funcionalidades incompletas o inconsistentes                  | 20     |
-| Insuficiente | La app no cumple con las funcionalidades mínimas                      | 10     |
+| Bueno        | La mayoría de funcionalidades funcionan, con pequeños errores         |      |
+| Básico       | Algunas funcionalidades incompletas o inconsistentes                  |      |
+| Insuficiente | La app no cumple con las funcionalidades mínimas                      |      |
 
 ### Navegación
 | Nivel        | Descripción                                      | Puntos |
 | ------------ | ------------------------------------------------ | ------ |
 | Excelente    | Uso correcto de Tabs y estructura clara de rutas | 15     |
-| Bueno        | Navegación funcional con pequeños detalles       | 10     |
-| Básico       | Navegación limitada o confusa                    | 5      |
+| Bueno        | Navegación funcional con pequeños detalles       |      |
+| Básico       | Navegación limitada o confusa                    |       |
 | Insuficiente | No hay navegación funcional                      | 0      |
 
 ### Manejo de Estado
 | Nivel        | Descripción                                                       | Puntos |
 | ------------ | ----------------------------------------------------------------- | ------ |
 | Excelente    | Uso correcto de useState, inmutabilidad y flujo entre componentes | 15     |
-| Bueno        | Uso adecuado con algunos errores menores                          | 10     |
-| Básico       | Uso limitado o incorrecto del estado                              | 5      |
-| Insuficiente | No se comprende el manejo de estado                               | 0      |
+| Bueno        | Uso adecuado con algunos errores menores                          |      |
+| Básico       | Uso limitado o incorrecto del estado                              |       |
+| Insuficiente | No se comprende el manejo de estado                               |       |
 
 ### Formulatio y validaciones
 | Nivel        | Descripción                                 | Puntos |
 | ------------ | ------------------------------------------- | ------ |
 | Excelente    | Inputs controlados + validaciones completas | 10     |
-| Bueno        | Inputs funcionales con validaciones básicas | 7      |
-| Básico       | Inputs sin validación adecuada              | 5      |
-| Insuficiente | Formulario no funcional                     | 0      |
+| Bueno        | Inputs funcionales con validaciones básicas |       |
+| Básico       | Inputs sin validación adecuada              |       |
+| Insuficiente | Formulario no funcional                     |       |
 
 ### UX
 | Nivel        | Descripción                                 | Puntos |
@@ -56,9 +56,9 @@ Máx 2 personas
  | Nivel        | Descripción                                                                                                                                                              | Puntos |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
 | Excelente    | Implementa correctamente al menos 1 API del dispositivo (cámara, notificaciones, ubicación) o integración con API externa (IA) de forma funcional y coherente con la app | 10     |
-| Bueno        | Implementa una API pero con limitaciones o integración básica                                                                                                            | 7      |
-| Básico       | Implementación parcial o con errores                                                                                                                                     | 5      |
-| Insuficiente | No implementa APIs del dispositivo ni integración externa                                                                                                                | 0      |
+| Bueno        | Implementa una API pero con limitaciones o integración básica                                                                                                            |       |
+| Básico       | Implementación parcial o con errores                                                                                                                                     |       |
+| Insuficiente | No implementa APIs del dispositivo ni integración externa                                                                                                                |       |
 
 
 ## Penalizaciones
