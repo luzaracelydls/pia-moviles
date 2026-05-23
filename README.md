@@ -26,7 +26,7 @@ Máx 2 personas
 | Excelente    | Uso correcto de Tabs y estructura clara de rutas | 15     |
 | Bueno        | Navegación funcional con pequeños detalles       |      |
 | Básico       | Navegación limitada o confusa                    |       |
-| Insuficiente | No hay navegación funcional                      | 0      |
+| Insuficiente | No hay navegación funcional                      |       |
 
 ### Manejo de Estado
 | Nivel        | Descripción                                                       | Puntos |
@@ -48,9 +48,9 @@ Máx 2 personas
 | Nivel        | Descripción                                 | Puntos |
 | ------------ | ------------------------------------------- | ------ |
 | Excelente    | Diseño completo                             | 10     |
-| Bueno        | Se tuvo cuidado del diseño                  | 7      |
-| Básico       | Diseño semi estructurado                    | 5      |
-| Insuficiente | Diseño no estructurado                      | 0      |
+| Bueno        | Se tuvo cuidado del diseño                  |       |
+| Básico       | Diseño semi estructurado                    |       |
+| Insuficiente | Diseño no estructurado                      |       |
 
  ### Uso de APIs y acceso a recursos de dispositivo
  | Nivel        | Descripción                                                                                                                                                              | Puntos |
